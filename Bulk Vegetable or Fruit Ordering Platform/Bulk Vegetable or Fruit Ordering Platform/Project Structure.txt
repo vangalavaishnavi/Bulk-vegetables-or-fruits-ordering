@@ -1,0 +1,21 @@
+bulk-veg-ordering/
+│
+├── backend/
+│   ├── db.js
+│   ├── server.js
+│   ├── package.json
+│   └── database.sqlite
+│
+├── frontend/
+│   ├── package.json
+│   └── src/
+│       ├── App.js
+│       ├── index.js
+│       ├── api.js
+│       └── pages/
+│           ├── Products.js
+│           ├── PlaceOrder.js
+│           ├── TrackOrder.js
+│           └── AdminOrders.js
+│
+└── README.md
